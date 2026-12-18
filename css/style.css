@@ -929,10 +929,13 @@ html { scroll-behavior: smooth; }
 .grow-page .gp-lang-radio { position: absolute; opacity: 0; pointer-events: none; }
 
 .grow-page .gp-lang-tabs {
-  position: relative;
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 110; /* floats above the menu overlay (z-index 100) */
   display: inline-flex;
   gap: 8px;
-  margin: 0 auto 38px;
+  margin: 0;
 }
 
 .grow-page .gp-lang-tab {
@@ -963,8 +966,20 @@ html { scroll-behavior: smooth; }
 .grow-page #gp-lang-ko:checked ~ .gp-soon .gp-lang-panel--en { display: none; }
 .grow-page #gp-lang-ko:checked ~ .gp-soon .gp-lang-panel--ko { display: block; }
 
+/* full-page translation: the nav bar, menu overlay and footer follow the
+   same radio hack — every translatable string is a .t-en / .t-ko pair */
+.grow-page .t-ko { display: none; }
+
+.grow-page #gp-lang-ko:checked ~ .gp-header .t-ko,
+.grow-page #gp-lang-ko:checked ~ .gp-menu-panel .t-ko,
+.grow-page #gp-lang-ko:checked ~ .gp-footer .t-ko { display: inline; }
+
+.grow-page #gp-lang-ko:checked ~ .gp-header .t-en,
+.grow-page #gp-lang-ko:checked ~ .gp-menu-panel .t-en,
+.grow-page #gp-lang-ko:checked ~ .gp-footer .t-en { display: none; }
+
 @media (max-width: 900px) {
-  .grow-page .gp-lang-tabs { margin-bottom: 32px; }
+  .grow-page .gp-lang-tabs { right: 16px; bottom: 16px; }
   .grow-page .gp-lang-tab { padding: 8px 16px; }
 }
 
