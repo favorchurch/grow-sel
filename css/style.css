@@ -821,15 +821,26 @@ html { scroll-behavior: smooth; }
 }
 .grow-page .sel-social img { width: 36px; height: 36px; display: block; }
 
-/* legal bar */
+/* legal bar — border runs full-bleed, but the cells sit in the same
+   contained column as the rest of the footer so they don't stretch apart
+   on wide screens */
 .grow-page .sel-legal {
-  display: flex;
-  flex-wrap: wrap;
   border-top: 1px solid #fff;
   margin-top: 10px;
-  padding: 10px;
+  padding: 14px 0;
   font-size: 14.4px;
 }
+
+.grow-page .sel-legal-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+.grow-page .sel-nowrap { white-space: nowrap; } /* keep "| Privacy Policy" from orphan-breaking */
 .grow-page .sel-legal p { padding: 5px 30px; }
 .grow-page .sel-copy { flex: 1 1 33.33%; text-align: left; }
 .grow-page .sel-biz {
@@ -858,7 +869,8 @@ html { scroll-behavior: smooth; }
   .grow-page .sel-info--mobile .sel-address { max-width: 299px; margin: 12px auto 0; padding-top: 0; }
   .grow-page .sel-info--mobile .sel-follow-title { margin-top: 30px; }
 
-  .grow-page .sel-legal { flex-direction: column; border-top: 0; padding-top: 15px; }
+  .grow-page .sel-legal { border-top: 0; padding-top: 15px; }
+  .grow-page .sel-legal-inner { flex-direction: column; }
   .grow-page .sel-legal p { padding: 10px 0; }
   .grow-page .sel-copy { order: 3; text-align: center; font-size: 12.8px; }
   .grow-page .sel-biz { order: 2; border: 0; border-top: 1px solid #fff; }
