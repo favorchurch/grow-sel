@@ -743,93 +743,134 @@ html { scroll-behavior: smooth; }
   color: #fff;
 }
 
-/* SEL footer: simple stacked layout, flat black */
+/* ---------- SEL footer — copied 1:1 from the favor.church/sel footer ----------
+   Source: favor.church/sel Elementor footer template #17680 (captured 2026-12-19).
+   When the live sel footer changes, re-copy its markup and values here so every
+   page connected to the sel footer stays identical. */
+
 .grow-page .gp-footer--sel {
-  padding-top: clamp(56px, 7vw, 84px);
-  padding-bottom: 28px;
+  background: #000;
+  color: #fbfbfb; /* live --e-global-color-secondary */
+  padding: 30px 0 0;
+  font-size: 16px;
+  line-height: 1.5;
   text-align: center;
 }
 
-.grow-page .gp-sel-gather h4 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(30px, 3.4vw, 46px);
-  letter-spacing: 0.02em;
-  margin: 0 0 6px;
+.grow-page .gp-footer--sel p { margin: 0; }
+
+.grow-page .gp-footer--sel a { color: #fff; text-decoration: none; }
+
+/* live .textlinkdk links: white with a thick white underline */
+.grow-page .sel-underline {
+  color: #fff;
+  border-bottom: 3px solid #fff;
+}
+.grow-page .sel-underline:hover { color: #eec552; border-color: #eec552; }
+
+/* gold link — live kit link color */
+.grow-page .sel-visit a { color: #ffb428; }
+.grow-page .sel-visit a:hover { color: #eec552; }
+
+/* brand row */
+.grow-page .sel-brand { padding: 0 24px; }
+.grow-page .sel-brand img { width: 80px; height: auto; }
+.grow-page .sel-tagline {
+  margin-top: 10px;
+  font-family: "Favorvetica", "Helvetica Neue", Lato, Helvetica, Arial, sans-serif;
+  font-size: 19.2px;
+  font-weight: 800;
+  letter-spacing: 0.56px;
 }
 
-.grow-page .gp-sel-gather p {
-  margin: 0 0 34px;
-  font-size: 14px;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  color: #bdbdbd;
+/* info row — three equal columns, as on the live site */
+.grow-page .sel-info {
+  display: flex;
+  justify-content: center;
+  max-width: 1160px;
+  margin: 24px auto 20px;
+  padding: 0 10px;
 }
 
-.grow-page .gp-sel-visit p {
-  margin: 0 0 6px;
-  font-size: 15px;
-  color: #cfcfcf;
-}
+.grow-page .sel-info .sel-col { flex: 1 1 33.33%; padding: 10px 0; }
 
-.grow-page .gp-sel-visit a {
-  color: #e27d60;
-  font-weight: 700;
-  font-size: 16px;
-  text-decoration: none;
-}
-
-.grow-page .gp-sel-visit a:hover { text-decoration: underline; }
-
-.grow-page .gp-sel-brandrow {
+.grow-page .sel-place {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 26px;
-  margin: 48px auto 34px;
+  gap: 8px;
 }
+.grow-page .sel-place img { width: 22px; height: auto; display: block; }
+.grow-page .sel-place a { font-weight: 800; letter-spacing: 0.56px; }
 
-.grow-page .gp-sel-logo { width: 56px; height: auto; }
+.grow-page .sel-address { padding-top: 12px; }
+.grow-page .sel-address strong { font-weight: 700; }
 
-.grow-page .gp-sel-global { margin-bottom: 26px; }
+.grow-page .sel-service { margin-bottom: 17px; font-weight: 800; letter-spacing: -0.5px; }
+.grow-page .sel-service span { letter-spacing: 0.56px; }
 
-.grow-page .gp-sel-global h5 {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.28em;
-  color: #9a9a9a;
-  margin: 0 0 10px;
-}
+.grow-page .sel-visit { margin: 0 auto; line-height: 1.4; }
 
-.grow-page .gp-sel-global-links {
+.grow-page .sel-follow-title { margin-bottom: 4px; font-weight: 800; letter-spacing: 0.56px; }
+
+.grow-page .sel-social {
   display: flex;
-  justify-content: center;
-  gap: 26px;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 12px 30px 0;
 }
+.grow-page .sel-social img { width: 36px; height: 36px; display: block; }
 
-.grow-page .gp-sel-global-links a {
-  color: #fff;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-decoration: none;
-}
-
-.grow-page .gp-sel-global-links a:hover { color: #e27d60; }
-
-.grow-page .gp-sel-legal {
-  border-top: 1px solid #262626;
-  padding-top: 18px;
-  font-size: 12.5px;
-  color: #9a9a9a;
+/* legal bar */
+.grow-page .sel-legal {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 6px 14px;
+  border-top: 1px solid #fff;
+  margin-top: 10px;
+  padding: 10px;
+  font-size: 14.4px;
+}
+.grow-page .sel-legal p { padding: 5px 30px; }
+.grow-page .sel-copy { flex: 1 1 33.33%; text-align: left; }
+.grow-page .sel-biz {
+  flex: 1 1 33.33%;
+  text-align: center;
+  border: 3px solid #333; /* faint box around the live center cell */
+}
+.grow-page .sel-campuses {
+  flex: 1 1 33.33%;
+  padding-right: 30px;
+  text-align: right;
+  letter-spacing: 0.5px;
+}
+.grow-page .sel-campuses strong { font-weight: 700; margin-right: 28px; }
+
+/* mobile layout — mirrors the live mobile-only footer section */
+.grow-page .sel-info--mobile { display: none; }
+
+@media (max-width: 767px) {
+  .grow-page .sel-info--desktop { display: none; }
+  .grow-page .sel-info--mobile { display: block; margin-bottom: 24px; }
+  .grow-page .sel-info--mobile .sel-service { margin-top: 24px; font-size: 19.2px; }
+  .grow-page .sel-info--mobile .sel-visit { margin-top: 20px; }
+  .grow-page .sel-info--mobile .sel-place { margin-top: 26px; }
+  .grow-page .sel-info--mobile .sel-place img { width: 24px; }
+  .grow-page .sel-info--mobile .sel-address { max-width: 299px; margin: 12px auto 0; padding-top: 0; }
+  .grow-page .sel-info--mobile .sel-follow-title { margin-top: 30px; }
+
+  .grow-page .sel-legal { flex-direction: column; border-top: 0; padding-top: 15px; }
+  .grow-page .sel-legal p { padding: 10px 0; }
+  .grow-page .sel-copy { order: 3; text-align: center; font-size: 12.8px; }
+  .grow-page .sel-biz { order: 2; border: 0; border-top: 1px solid #fff; }
+  .grow-page .sel-campuses { order: 1; text-align: center; }
 }
 
-.grow-page .gp-sel-legal a { color: #bdbdbd; text-decoration: none; }
-.grow-page .gp-sel-legal a:hover { color: #e27d60; }
+/* tablet: legal cells wrap like the live 60/40 split */
+@media (max-width: 1024px) and (min-width: 768px) {
+  .grow-page .sel-copy { flex: 1 1 60%; }
+  .grow-page .sel-biz { flex: 1 1 100%; order: 3; }
+  .grow-page .sel-campuses { flex: 1 1 40%; }
+}
 
 /* ---------- Korean translation block (SEL coming soon) ---------- */
 
