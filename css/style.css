@@ -396,9 +396,12 @@ html { scroll-behavior: smooth; }
 }
 
 .grow-page .gp-menu-close {
-  position: absolute;
-  top: 18px;
-  right: 26px;
+  /* sits in normal flow above the social row so it never overlaps the icons */
+  position: static;
+  display: block;
+  width: fit-content; /* shrink-wrap so the click target is just the glyph */
+  margin: 0 -6px 18px auto; /* -6px optically aligns the glyph with the icons below */
+  padding: 6px;
   font-size: 20px;
   cursor: pointer;
   color: #fff;
