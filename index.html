@@ -180,10 +180,17 @@
     </div>
 
     <div class="sel-legal">
-      <p class="sel-copy">&copy; 2025 Favor Church Seoul. All rights reserved. | <a class="sel-underline" href="https://favor.church/korea/privacypolicy">Privacy Policy</a></p>
+      <p class="sel-copy">&copy; <span class="js-year">2026</span> Favor Church Seoul. All rights reserved. | <a class="sel-underline" href="https://favor.church/korea/privacypolicy">Privacy Policy</a></p>
       <p class="sel-biz">Business Registration Number: 113-82-82454&nbsp; | &nbsp;<a class="sel-underline" href="mailto:seoul@favor.church">seoul@favor.church</a></p>
       <p class="sel-campuses" id="favorlocations"><strong>FAVOR CHURCH</strong><a href="https://favor.church/mnl">MNL</a> | <a href="https://favor.church/bne/">BNE</a> | <a href="https://favor.church/sel">SEL</a></p>
     </div>
   </footer>
+
+  <!-- keep the copyright year current without a rebuild; static text is the fallback -->
+  <script>
+    document.querySelectorAll(".js-year").forEach(function (el) {
+      el.textContent = new Date().getFullYear();
+    });
+  </script>
 </body>
 </html>
