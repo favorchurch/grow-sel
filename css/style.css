@@ -871,6 +871,50 @@ html { scroll-behavior: smooth; }
   opacity: 0.65;
 }
 
+/* ---------- ENG/KOR language tabs (CSS-only radio hack — grow-sel page) ---------- */
+
+.grow-page .gp-lang-radio { position: absolute; opacity: 0; pointer-events: none; }
+
+.grow-page .gp-lang-tabs {
+  position: relative;
+  display: inline-flex;
+  gap: 8px;
+  margin: 0 auto 38px;
+}
+
+.grow-page .gp-lang-tab {
+  cursor: pointer;
+  padding: 9px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-indent: 0.22em;
+  transition: color 0.15s, border-color 0.15s, background 0.15s;
+}
+
+.grow-page .gp-lang-tab:hover { color: #fff; border-color: #fff; }
+
+.grow-page #gp-lang-en:checked ~ .gp-soon .gp-lang-tab[for="gp-lang-en"],
+.grow-page #gp-lang-ko:checked ~ .gp-soon .gp-lang-tab[for="gp-lang-ko"] {
+  background: #e27d60; /* SEL coral accent */
+  border-color: #e27d60;
+  color: #fff;
+}
+
+.grow-page .gp-lang-panel { position: relative; }
+.grow-page .gp-lang-panel--ko { display: none; }
+
+.grow-page #gp-lang-ko:checked ~ .gp-soon .gp-lang-panel--en { display: none; }
+.grow-page #gp-lang-ko:checked ~ .gp-soon .gp-lang-panel--ko { display: block; }
+
+@media (max-width: 900px) {
+  .grow-page .gp-lang-tabs { margin-bottom: 32px; }
+  .grow-page .gp-lang-tab { padding: 8px 16px; }
+}
+
 /* ---------- ASK GROW chatbot (index page) ---------- */
 
 .grow-page .gp-chat-fab {

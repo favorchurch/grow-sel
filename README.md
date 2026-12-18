@@ -12,15 +12,20 @@ it. WordPress is never modified; this page is standalone.
 
 ## Structure
 
-- `index.html` — the coming soon page (menu + campus selector are CSS-only)
+- `index.html` — the coming soon page (menu, campus selector, and the
+  ENG/KOR language tabs are all CSS-only — no JavaScript)
 - `css/style.css` — styles (same file as the grow repo; includes the main
-  page's rules, harmless here, keeps the two repos easy to sync)
+  page's rules, harmless here, keeps the two repos easy to sync — except the
+  `ENG/KOR language tabs` section, which exists only in this repo)
 - `images/` — official white GROW lockup SVG, Seoul and Favor header logos
 
 Fonts load from Google Fonts (Anton + Inter; Noto Sans KR).
 
 ## Notes
 
+- The **ENG / KOR tabs** switch the coming-soon text between English and the
+  한국어 translation (radio-input CSS hack, ENG is the default). The VISIT
+  FAVOR SEL button shows in both languages.
 - Canonical URL: `https://favor.church/sel/grow`; the page carries
   `<meta name="robots" content="noindex">` until it goes live.
 - The **VISIT FAVOR SEL** button and all menu/footer links point at the live

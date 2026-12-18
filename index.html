@@ -17,6 +17,10 @@
   <!-- CSS-only menu toggle (checkbox hack; no JavaScript) -->
   <input type="checkbox" id="gp-menu-toggle" class="gp-menu-toggle">
 
+  <!-- CSS-only ENG/KOR language tabs (radio hack; no JavaScript) -->
+  <input type="radio" name="gp-lang" id="gp-lang-en" class="gp-lang-radio" checked>
+  <input type="radio" name="gp-lang" id="gp-lang-ko" class="gp-lang-radio">
+
   <!-- header — Favor Seoul campus branding -->
   <header class="gp-header gp-header--sel">
     <a class="gp-header-logo" href="https://favor.church/sel">
@@ -87,23 +91,38 @@
          alt="GROW discipleship pathway — Foundation. Freedom. Purpose."
          width="1785" height="689">
 
-    <p class="gp-soon-kicker">GROW AT FAVOR <span class="gp-accent">SEL</span></p>
-    <h1 class="gp-soon-title">COMING SOON<span class="gp-accent">.</span></h1>
-
-    <div class="gp-soon-actions">
-      <a class="gp-btn gp-btn--outline" href="https://favor.church/sel">VISIT FAVOR SEL</a>
+    <!-- ENG/KOR language tabs -->
+    <div class="gp-lang-tabs" role="group" aria-label="Language">
+      <label class="gp-lang-tab" for="gp-lang-en">ENG</label>
+      <label class="gp-lang-tab" for="gp-lang-ko">KOR</label>
     </div>
 
-    <p class="gp-soon-motif">FOUNDATION.&nbsp;&nbsp;FREEDOM.&nbsp;&nbsp;PURPOSE.</p>
+    <!-- English -->
+    <div class="gp-lang-panel gp-lang-panel--en">
+      <p class="gp-soon-kicker">GROW AT FAVOR <span class="gp-accent">SEL</span></p>
+      <h1 class="gp-soon-title">COMING SOON<span class="gp-accent">.</span></h1>
+
+      <div class="gp-soon-actions">
+        <a class="gp-btn gp-btn--outline" href="https://favor.church/sel">VISIT FAVOR SEL</a>
+      </div>
+
+      <p class="gp-soon-motif">FOUNDATION.&nbsp;&nbsp;FREEDOM.&nbsp;&nbsp;PURPOSE.</p>
+    </div>
 
     <!-- 한국어 -->
-    <div class="gp-soon-ko">
-      <h2 class="gp-soon-ko-title">곧 시작됩니다<span class="gp-accent">.</span></h2>
+    <div class="gp-lang-panel gp-lang-panel--ko" lang="ko">
+      <h1 class="gp-soon-ko-title">곧 시작됩니다<span class="gp-accent">.</span></h1>
+
       <p class="gp-soon-ko-text">
         페이버 서울 교회의 그로우 — 신앙의 <strong>기초</strong>를 다지고,
         그리스도 안에서의 <strong>자유</strong>를 경험하며, 하나님이 주신
         <strong>목적</strong>을 발견하세요. 서울 트랙 일정이 곧 공개됩니다.
       </p>
+
+      <div class="gp-soon-actions">
+        <a class="gp-btn gp-btn--outline" href="https://favor.church/sel">VISIT FAVOR SEL</a>
+      </div>
+
       <p class="gp-soon-ko-motif">기초. 자유. 목적.</p>
     </div>
   </section>
