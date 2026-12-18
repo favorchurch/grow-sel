@@ -23,8 +23,6 @@ Fonts load from Google Fonts (Anton + Inter; Noto Sans KR).
 
 - Canonical URL: `https://favor.church/sel/grow`; the page carries
   `<meta name="robots" content="noindex">` until it goes live.
-- **EXPLORE GROW AT MANILA** points at `https://grow.favor.church` (404
-  until DNS/routing is wired).
 - The **VISIT FAVOR SEL** button and all menu/footer links point at the live
   Favor Seoul site (`favor.church/sel/…`).
 - All asset paths are relative, so the page works from any subpath (e.g.
