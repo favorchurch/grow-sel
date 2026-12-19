@@ -734,6 +734,21 @@ html { scroll-behavior: smooth; }
 
 .grow-page .gp-header--sel .gp-header-logo img { height: 44px; }
 
+/* phones: icon-only menu button (requested 2026-12-19). The "MENU / 메뉴" word is hidden but kept
+   for screen readers; the padding keeps the burger a finger-sized tap target where the button was. */
+@media (max-width: 767px) {
+  .grow-page .gp-menu-btn { padding: 15px 0 15px 16px; }
+  .grow-page .gp-menu-btn > span:not(.gp-burger) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
 .grow-page .gp-menu-cta--accent {
   background: #e27d60;
   color: #fff;
